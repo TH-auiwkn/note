@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-11-28T03:47:15.564773+00:00",
+  "generatedAt": "2026-11-29T02:54:28.542742+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 513,
+  "articleCount": 514,
   "articles": [
+    {
+      "id": "n50b4b0d5bf44",
+      "title": "たまにはゆる〜いAIの記事を…その6",
+      "url": "https://note.com/pharma_i_cist/n/n50b4b0d5bf44",
+      "date": "2026-11-29",
+      "category": "news",
+      "tags": [
+        "AI活用",
+        "ゲーム",
+        "動画",
+        "AIとやってみた",
+        "Gemini",
+        "Google",
+        "薬剤師",
+        "醤油おじさん"
+      ],
+      "summary": "最近、Gemini 4 Neonがものすごく話題になっていますね。 このモデルは、簡単に言うと… …つまり、「たくさんの情報を保持できて、難しくて複雑なタスクをスピード感を持って上手にこなすモデル」ということです。 せっかくなので、なにか作ってもらいましょう1. 動画 まずは、10秒程度のシンプルな啓発動画を作ってもらいました。 次に、マジカル☆しょうゆ戦士…"
+    },
     {
       "id": "n1c49011cabe0",
       "title": "なぜ人は、身近な人に話しづらい悩みをAIに打ち明けるのか",
