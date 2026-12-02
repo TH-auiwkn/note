@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-01T10:29:07.243557+00:00",
+  "generatedAt": "2026-12-02T17:18:32.492977+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 516,
+  "articleCount": 517,
   "articles": [
+    {
+      "id": "nba7c72cfecf5",
+      "title": "電子カルテを操作するAIの危険な行動を、別のAIは見抜けるか",
+      "url": "https://note.com/pharma_i_cist/n/nba7c72cfecf5",
+      "date": "2026-12-02",
+      "category": "news",
+      "tags": [
+        "研究",
+        "AIエージェント",
+        "医療",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "薬局",
+        "患者"
+      ],
+      "summary": "今回の研究は、電子カルテを操作するAIエージェントの危険な行動を、評価役の別のAIがどこまで見抜けるかを検証したものです。 研究の方法1. 検証の環境 今回の研究では、匿名化された100名分の患者情報と785,207件の診療記録が（架空の）電子カルテに収められた環境「MedAgentBench」が用いられました。 この環境では、AIは最大8回のやり取りを通じ…"
+    },
     {
       "id": "n7b93aacd43cb",
       "title": "ChatGPTで作成した「Sites」に、維持費がかかるようになります",
