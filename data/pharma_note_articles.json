@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-02T17:18:32.492977+00:00",
+  "generatedAt": "2026-12-03T21:24:17.190735+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 517,
+  "articleCount": 518,
   "articles": [
+    {
+      "id": "n0a9aa92dc7f9",
+      "title": "カメラ付きスマートグラスを使うときは…",
+      "url": "https://note.com/pharma_i_cist/n/n0a9aa92dc7f9",
+      "date": "2026-12-03",
+      "category": "usage",
+      "tags": [
+        "リスク",
+        "ルール",
+        "薬剤師",
+        "マナー",
+        "倫理",
+        "薬局",
+        "meta",
+        "AIリテラシー"
+      ],
+      "summary": "Ray-Ban Metaなどのカメラ付きスマートグラスに関して、海外の一部施設では持ち込みや利用に関する制限を導入しはじめています [1] 。 今回は実際の海外の例などを見ながら、スマートグラスを活用するうえでの注意点を考えていきましょう。 各国・各施設の対応例2026年11月30日現在、海外ではスマートグラスに関して以下のような対応が取られています。 アメ…"
+    },
     {
       "id": "nba7c72cfecf5",
       "title": "電子カルテを操作するAIの危険な行動を、別のAIは見抜けるか",
