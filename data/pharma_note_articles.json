@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-03T21:24:17.190735+00:00",
+  "generatedAt": "2026-12-04T10:58:14.920642+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 518,
+  "articleCount": 519,
   "articles": [
+    {
+      "id": "n611619a3f535",
+      "title": "Claudeの「アーティファクト」で作成したアプリが、PCにインストールできるようになった…ようですが？",
+      "url": "https://note.com/pharma_i_cist/n/n611619a3f535",
+      "date": "2026-12-04",
+      "category": "usage",
+      "tags": [
+        "AI活用",
+        "AIとやってみた",
+        "Claude",
+        "アプリ",
+        "薬剤師",
+        "Anthropic",
+        "機能",
+        "薬局"
+      ],
+      "summary": "ちょっと前の話題になりますが、Claudeの「アーティファクト」で作成したアプリを、Windows・Macのパソコンに独立したアプリとしてインストールできるようになりました。 今回は実際にこの新機能を試してみようと思います。 なお、アーティファクトでアプリを作る詳しい手順に関しては下記事で解説していますので、まだアーティファクトを使ったことがないという方はぜ…"
+    },
     {
       "id": "n0a9aa92dc7f9",
       "title": "カメラ付きスマートグラスを使うときは…",
