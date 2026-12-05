@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-04T10:58:14.920642+00:00",
+  "generatedAt": "2026-12-05T03:28:00.091867+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 519,
+  "articleCount": 520,
   "articles": [
+    {
+      "id": "n374ab5c10c85",
+      "title": "教員が授業に合わせて設計したAIは、試験の成績を伸ばせるか",
+      "url": "https://note.com/pharma_i_cist/n/n374ab5c10c85",
+      "date": "2026-12-05",
+      "category": "news",
+      "tags": [
+        "教育",
+        "AIエージェント",
+        "研究",
+        "薬剤師",
+        "ツール",
+        "論文",
+        "薬局"
+      ],
+      "summary": "今回の研究は、担当教員が自分の授業に合わせて設計したAIツールを導入すると、AIツールを使えない試験の成績や学習への参加度、および学習の満足度がどう変わるのかを検証したものです。 研究の方法1. 研究の対象 今回の研究の対象となったのは、アメリカを中心とする19箇所の大学における、42名の教員が担当する55クラスです（学部30クラス、大学院25クラス）。実施…"
+    },
     {
       "id": "n611619a3f535",
       "title": "Claudeの「アーティファクト」で作成したアプリが、PCにインストールできるようになった…ようですが？",
