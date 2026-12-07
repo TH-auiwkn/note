@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-06T03:04:32.892953+00:00",
+  "generatedAt": "2026-12-07T03:07:44.777633+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 521,
+  "articleCount": 522,
   "articles": [
+    {
+      "id": "n9db688cb62f0",
+      "title": "たまにはゆる〜いAIの記事を…その7",
+      "url": "https://note.com/pharma_i_cist/n/n9db688cb62f0",
+      "date": "2026-12-07",
+      "category": "usage",
+      "tags": [
+        "AI活用",
+        "ゲーム",
+        "AIとやってみた",
+        "Gemini",
+        "Google",
+        "薬剤師",
+        "醤油おじさん"
+      ],
+      "summary": "マジカル☆しょうゆ戦士 第3話「毛虫のバラード」 ところで、全く関係ない話題で恐縮ですが先日Googleが、AIと一緒に2D・3Dゲームを作れるツール「Pillowfort」なるものをリリースしていました。 なので、この間Neonに作ってもらった「マジカル☆しょうゆ戦士 100mダッシュ！」をリメイクしてもらおうと思います。 …といっても、Neonに出した指…"
+    },
     {
       "id": "n349af8889e22",
       "title": "たまには私の近況を…その15",
