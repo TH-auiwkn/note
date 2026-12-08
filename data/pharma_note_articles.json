@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-07T03:07:44.777633+00:00",
+  "generatedAt": "2026-12-08T07:28:04.085713+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 522,
+  "articleCount": 523,
   "articles": [
+    {
+      "id": "n76e41a586718",
+      "title": "皮膚の写真をAIに与えて、リスクを評価させたところ…",
+      "url": "https://note.com/pharma_i_cist/n/n76e41a586718",
+      "date": "2026-12-08",
+      "category": "usage",
+      "tags": [
+        "アプリ",
+        "医療",
+        "リスク",
+        "薬剤師",
+        "薬局",
+        "皮膚",
+        "AIリテラシー",
+        "研究"
+      ],
+      "summary": "こちらは、10種類の「皮膚の写真からがんの疑いを判定する、一般向けAIアプリ」を調べたところ、「前がん病変・皮膚がんを見つける力」と「良性腫瘍を正しく良性と判定する力」の両方で研究チームの基準を満たしたアプリはなかったという報告です。 ノースウェスタン大学は、アプリの「低リスク」という判定でユーザーが安心してしまい、本来必要な受診が遅れてしまう可能性がある点…"
+    },
     {
       "id": "n9db688cb62f0",
       "title": "たまにはゆる〜いAIの記事を…その7",
