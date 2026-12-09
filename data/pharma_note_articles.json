@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-08T07:28:04.085713+00:00",
+  "generatedAt": "2026-12-09T06:31:52.959794+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 523,
+  "articleCount": 524,
   "articles": [
+    {
+      "id": "n298b4a455ac8",
+      "title": "インドネシアの薬剤師のAI事情を見てみましょう",
+      "url": "https://note.com/pharma_i_cist/n/n298b4a455ac8",
+      "date": "2026-12-09",
+      "category": "usage",
+      "tags": [
+        "研究",
+        "医療",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "インドネシア",
+        "薬局"
+      ],
+      "summary": "今回の研究は、インドネシアの薬剤師が業務におけるAIをどのように認識し、実際にどのように活用しているかを調査したものです。 研究の方法研究は、質問票の作成および妥当性の確認を行う第1段階と、その質問票を使って全国の薬剤師にアンケートを行う第2段階に分かれています。 1. 第1段階 第1段階では、以下の項目で構成された質問票が作成されました。 基本属性 年齢層…"
+    },
     {
       "id": "n76e41a586718",
       "title": "皮膚の写真をAIに与えて、リスクを評価させたところ…",
