@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-09T06:31:52.959794+00:00",
+  "generatedAt": "2026-12-10T10:14:40.739119+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 524,
+  "articleCount": 525,
   "articles": [
+    {
+      "id": "n7fce462258f0",
+      "title": "アメリカ・ユタ州で、精神科領域の一部医薬品に関する処方更新の実証が始まりました",
+      "url": "https://note.com/pharma_i_cist/n/n7fce462258f0",
+      "date": "2026-12-10",
+      "category": "usage",
+      "tags": [
+        "未来",
+        "アメリカ",
+        "医療",
+        "薬剤師",
+        "薬局",
+        "処方",
+        "実証実験",
+        "患者"
+      ],
+      "summary": "オンライン精神科診療サービスを提供するLegion Healthは、アメリカ・ユタ州の承認のもと、2026年12月1日からAIを活用した処方更新の実証を開始しました。 処方更新の対象となるのは、「症状が安定している患者が継続して服用している、一部の精神科領域の医薬品」で、従来と同じ用法・用量で継続する場合の処方更新に限られます。 最初の250件の処方更新は医…"
+    },
     {
       "id": "n298b4a455ac8",
       "title": "インドネシアの薬剤師のAI事情を見てみましょう",
