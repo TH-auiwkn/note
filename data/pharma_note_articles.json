@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-11T11:27:18.764442+00:00",
+  "generatedAt": "2026-12-12T11:45:29.025009+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 526,
+  "articleCount": 527,
   "articles": [
+    {
+      "id": "n249750205c9e",
+      "title": "医療機関のAIセキュリティ事情を見てみましょう",
+      "url": "https://note.com/pharma_i_cist/n/n249750205c9e",
+      "date": "2026-12-12",
+      "category": "security",
+      "tags": [
+        "医療",
+        "セキュリティ",
+        "薬剤師",
+        "薬局",
+        "AI導入",
+        "AIリテラシー",
+        "医療機関",
+        "シャドーAI"
+      ],
+      "summary": "情報元：The HIPAA Journal「Study reveals patient data is being exposed to unauthorized AI agents」 https://www.hipaajournal.com/ai-agents-healthcare-security/ こちらは、アメリカのサイバーセキュリティ企業RSAが公…"
+    },
     {
       "id": "nb8fe30fb6de7",
       "title": "AIで生成された医療従事者が、特定のサプリメントを推奨する？",
