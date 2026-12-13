@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-12T11:45:29.025009+00:00",
+  "generatedAt": "2026-12-13T09:30:01.871324+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 527,
+  "articleCount": 528,
   "articles": [
+    {
+      "id": "nf5bdccca510c",
+      "title": "たまにはゆる〜いAIの記事を…その8",
+      "url": "https://note.com/pharma_i_cist/n/nf5bdccca510c",
+      "date": "2026-12-13",
+      "category": "news",
+      "tags": [
+        "AI活用",
+        "漫画",
+        "AIとやってみた",
+        "画像",
+        "薬剤師",
+        "StableDiffusion",
+        "醤油おじさん",
+        "Google"
+      ],
+      "summary": "皆さん、Googleが「Nano Banana 3」をリリースしましたね。 正直に申し上げると、Nano Banana 2.1で生成された画像とNano Banana 3で生成された画像を提示されて、「どっちがNano Banana 3でしょうか！」と言われても見分けられないくらいにはNano Banana 2.1の画像生成は優秀だったわけですが、画像やテキ…"
+    },
     {
       "id": "n249750205c9e",
       "title": "医療機関のAIセキュリティ事情を見てみましょう",
