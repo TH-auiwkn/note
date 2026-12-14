@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-13T09:30:01.871324+00:00",
+  "generatedAt": "2026-12-14T09:54:27.396456+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 528,
+  "articleCount": 529,
   "articles": [
+    {
+      "id": "n39516d7ff56d",
+      "title": "Gemini Notebookで、マンガ形式の資料が作れるように",
+      "url": "https://note.com/pharma_i_cist/n/n39516d7ff56d",
+      "date": "2026-12-14",
+      "category": "news",
+      "tags": [
+        "マンガ",
+        "AI活用",
+        "AIとやってみた",
+        "Gemini",
+        "Google",
+        "薬剤師",
+        "noteで読めるマンガ",
+        "薬局"
+      ],
+      "summary": "先日、Gemini Notebookの新機能「コミック」がリリースされました。 ノートブック内の指定した情報源をもとにした解説を、マンガ形式で生成してくれるという機能ですね。 今回はこの機能を使って、マンガ形式の解説資料を作ってみましょう。 さっそく使ってみましょう1. マンガを作ってみる 使い方は非常にシンプルで、Gemini Notebookにアクセスし…"
+    },
     {
       "id": "nf5bdccca510c",
       "title": "たまにはゆる〜いAIの記事を…その8",
