@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-14T09:54:27.396456+00:00",
+  "generatedAt": "2026-12-15T15:57:47.965500+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 529,
+  "articleCount": 530,
   "articles": [
+    {
+      "id": "n25443f046305",
+      "title": "最近のAIは、過去の「AIのクセ」から脱却したのか",
+      "url": "https://note.com/pharma_i_cist/n/n25443f046305",
+      "date": "2026-12-15",
+      "category": "news",
+      "tags": [
+        "研究",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "検証",
+        "薬局",
+        "LLM",
+        "プロンプト"
+      ],
+      "summary": "今回の研究は、LLM（生成AIに搭載されているモデル）の弱点やバイアスを報告した過去の論文50件に関して、2024年から2026年に公開された20種類のモデルで同じ実験をやり直し、その知見が成り立つのかを検証したものです。 研究の方法1. 50件の知見の抽出 著者らは2026年3月29日以前に公開された論文の中から、「APIを経由したプロンプトだけで実行でき…"
+    },
     {
       "id": "n39516d7ff56d",
       "title": "Gemini Notebookで、マンガ形式の資料が作れるように",
