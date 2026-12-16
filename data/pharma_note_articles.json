@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-15T15:57:47.965500+00:00",
+  "generatedAt": "2026-12-16T09:44:09.982161+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 530,
+  "articleCount": 531,
   "articles": [
+    {
+      "id": "n9f64f51dae4a",
+      "title": "SOAP形式の薬歴のS欄から、AIが出血傾向を検出できるか",
+      "url": "https://note.com/pharma_i_cist/n/n9f64f51dae4a",
+      "date": "2026-12-16",
+      "category": "news",
+      "tags": [
+        "研究",
+        "医療",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "薬局",
+        "患者"
+      ],
+      "summary": "今回の研究は、クラウド型電子薬歴「Musubi」に記録された患者の主観的情報（SOAP形式のS欄）から、出血傾向の記載を自動検出する自然言語処理モデルを開発し、その性能を検証したものです。 研究の方法1. 対象となった薬歴と薬剤 今回の研究では、Musubiを利用する薬局のうち、2023年6月1日から2024年5月31日までの各月に1枚以上の薬歴が確定してお…"
+    },
     {
       "id": "n25443f046305",
       "title": "最近のAIは、過去の「AIのクセ」から脱却したのか",
