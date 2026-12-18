@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-17T02:07:07.806221+00:00",
+  "generatedAt": "2026-12-18T01:18:15.929057+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 532,
+  "articleCount": 533,
   "articles": [
+    {
+      "id": "naf1dfad676b5",
+      "title": "日本の生成AIユーザーは、サプリメントについてどのように考えているか",
+      "url": "https://note.com/pharma_i_cist/n/naf1dfad676b5",
+      "date": "2026-12-18",
+      "category": "news",
+      "tags": [
+        "健康",
+        "研究",
+        "医療",
+        "薬剤師",
+        "論文",
+        "サプリメント",
+        "薬局",
+        "健康食品"
+      ],
+      "summary": "元論文：Liu, M et al., (2026). Associations between unsupported hypertension-related dietary supplement beliefs, purchase intentions, and the sharing intention of generative artificial…"
+    },
     {
       "id": "n3da9dd34c10a",
       "title": "医療機関の領収書や処方箋は、絶対に偽造・変造してはなりません",
