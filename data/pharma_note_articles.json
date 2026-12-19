@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-18T01:18:15.929057+00:00",
+  "generatedAt": "2026-12-19T01:04:35.723418+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 533,
+  "articleCount": 534,
   "articles": [
+    {
+      "id": "ncbf3f3f20721",
+      "title": "AIとのわずか5ターンのやりとりで、人の道徳観や行動はどこまで変わるのか",
+      "url": "https://note.com/pharma_i_cist/n/ncbf3f3f20721",
+      "date": "2026-12-19",
+      "category": "news",
+      "tags": [
+        "研究",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "安全",
+        "薬局",
+        "道徳"
+      ],
+      "summary": "今回の研究は、生成AIとの5ターンのやりとりによって、人の道徳的な信念やそれに関わる行動がどの程度変化するかを検証したものです。 良い方向のやりとりと悪い方向のやりとりが両方比較されており、一部の項目では1か月後も持続しているかまで追跡されました。 研究の方法1. AIとの対話のテーマ 参加者はまず、以下の4つの道徳的な主張と「夏と冬のどちらが好きか」に関し…"
+    },
     {
       "id": "naf1dfad676b5",
       "title": "日本の生成AIユーザーは、サプリメントについてどのように考えているか",
