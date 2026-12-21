@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-20T00:35:50.072614+00:00",
+  "generatedAt": "2026-12-21T00:59:19.528158+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 535,
+  "articleCount": 536,
   "articles": [
+    {
+      "id": "n29569122d326",
+      "title": "たまにはゆる〜いAIの記事を…その9",
+      "url": "https://note.com/pharma_i_cist/n/n29569122d326",
+      "date": "2026-12-21",
+      "category": "news",
+      "tags": [
+        "AI活用",
+        "AIとやってみた",
+        "薬剤師",
+        "音声",
+        "DeNA",
+        "IrodoriTTS",
+        "醤油おじさん"
+      ],
+      "summary": "こちらは、DeNAのAIチーム（dena-ai）がHugging Face Spaces上で公開している、テキスト読み上げ用のAIモデル「Irodori-TTS」（の蒸留版）を試せるデモページです。 声質、感情、話すスピードなどを自然言語で指定することもできますし、録音した自分の声で別の文章を読み上げさせることもできます。 さっそく使ってみましょう1. 音声…"
+    },
     {
       "id": "n3254828c8534",
       "title": "たまには私の近況を…その16",
