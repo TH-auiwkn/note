@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-22T03:08:28.227541+00:00",
+  "generatedAt": "2026-12-23T02:00:21.705832+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 537,
+  "articleCount": 538,
   "articles": [
+    {
+      "id": "n3a9839aad5b1",
+      "title": "AIによる業務効率化にあたって、無視できない「コスト」を考える",
+      "url": "https://note.com/pharma_i_cist/n/n3a9839aad5b1",
+      "date": "2026-12-23",
+      "category": "usage",
+      "tags": [
+        "リスク",
+        "システム",
+        "薬剤師",
+        "課題",
+        "コスト",
+        "薬局",
+        "事例"
+      ],
+      "summary": "こちらは、「AIによる業務効率化が進む一方で、AIそのものの利用料が無視できない経営コストになりつつある」という内容の共同通信の記事です。 今回は、こちらの記事で名前が挙がっているSansanの公式noteの記事の内容 [2] も踏まえて、AIシステムのコストについて改めて考えてみましょう。 記事によると…ある社員のアカウントにひも付いたAI利用料が、月額9…"
+    },
     {
       "id": "nd24fb0e388ef",
       "title": "情報の分類・評価・選択に特化した「Gemini Decision 2」を使ってみる",
