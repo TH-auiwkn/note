@@ -1,11 +1,26 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-23T02:00:21.705832+00:00",
+  "generatedAt": "2026-12-24T02:18:59.543470+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 538,
+  "articleCount": 539,
   "articles": [
+    {
+      "id": "n837dc2dd525b",
+      "title": "今年一年のnote記事を振り返る（前編）",
+      "url": "https://note.com/pharma_i_cist/n/n837dc2dd525b",
+      "date": "2026-12-24",
+      "category": "blog",
+      "tags": [
+        "振り返りnote",
+        "薬剤師",
+        "今年の振り返り",
+        "薬局",
+        "AIで広がった2026"
+      ],
+      "summary": "もうすぐ2026年も終了ということで、そろそろ2026年の私のnoteを振り返ってみようと思います。 去年はちょっとおしゃれ（？）なものを作りましたが、今回は趣向を変えて淡々と振り返っていきましょう。 記事に関連する振り返り1. 記事の内訳を見てみる 普段私のnoteをお読みいただいている方ならご存知かもしれませんが、私は基本的にnoteに記事を投稿していま…"
+    },
     {
       "id": "n3a9839aad5b1",
       "title": "AIによる業務効率化にあたって、無視できない「コスト」を考える",
