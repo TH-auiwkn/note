@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-24T02:18:59.543470+00:00",
+  "generatedAt": "2026-12-25T02:16:13.523159+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 539,
+  "articleCount": 540,
   "articles": [
+    {
+      "id": "ncb1543014a37",
+      "title": "今年一年のnote記事を振り返る（後編）",
+      "url": "https://note.com/pharma_i_cist/n/ncb1543014a37",
+      "date": "2026-12-25",
+      "category": "blog",
+      "tags": [
+        "ラジオ",
+        "AIとやってみた",
+        "振り返りnote",
+        "2026年",
+        "薬剤師",
+        "今年の振り返り",
+        "音声",
+        "AIで広がった2026"
+      ],
+      "summary": "こんにちは！はじめましての人ははじめまして！どうも、醤油おじさんです！みんなからは醤油おじさんと呼ばれていますよ！ いやぁ〜、2026年もあと僅かとなりましたね。早いものです。この間「もう1年の12分の1がおわっちゃったよぉ〜」なんて言ってたと思うんですけどね。…え？俺だけ？ディレクターは言わないの？マジで！？ジェネレーションギャップを感じちゃうよ〜。まあ俺…"
+    },
     {
       "id": "n837dc2dd525b",
       "title": "今年一年のnote記事を振り返る（前編）",
