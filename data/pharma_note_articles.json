@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-25T02:16:13.523159+00:00",
+  "generatedAt": "2026-12-26T02:06:08.458917+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 540,
+  "articleCount": 541,
   "articles": [
+    {
+      "id": "n9d358199a985",
+      "title": "Claudeを使って、さらに高性能なAIを開発することができなくなる？",
+      "url": "https://note.com/pharma_i_cist/n/n9d358199a985",
+      "date": "2026-12-26",
+      "category": "news",
+      "tags": [
+        "Claude",
+        "リスク",
+        "薬剤師",
+        "Anthropic",
+        "安全",
+        "薬局",
+        "研究"
+      ],
+      "summary": "2026年12月18日、AnthropicはAIの研究開発にClaudeを利用する際のセーフガードを強化することを発表しました。 この発表に対してSNS上では様々な意見が挙がっており、2026年12月23日現在も議論が巻き起こっています。 今回はこの発表が何を意味しているのかを改めて確認し、そしてなぜ議論が巻き起こっているのかを整理していきたいと思います。…"
+    },
     {
       "id": "ncb1543014a37",
       "title": "今年一年のnote記事を振り返る（後編）",
