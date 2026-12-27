@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-26T02:06:08.458917+00:00",
+  "generatedAt": "2026-12-27T01:17:21.794298+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 541,
+  "articleCount": 542,
   "articles": [
+    {
+      "id": "nb290fb234a01",
+      "title": "たまにはゆる〜いAIの記事を…その10",
+      "url": "https://note.com/pharma_i_cist/n/nb290fb234a01",
+      "date": "2026-12-27",
+      "category": "usage",
+      "tags": [
+        "ChatGPT",
+        "AI活用",
+        "漫画",
+        "AIとやってみた",
+        "OpenAI",
+        "薬剤師",
+        "noteで読めるマンガ",
+        "薬局"
+      ],
+      "summary": "マジカル☆しょうゆ戦士 第5話「それでも俺達は…」そういえば、ChatGPTで効果音が生成できるようになりました先日のアップデートで、ChatGPTのチャットで指示をすることで効果音を生成できるようになったようです。…有料プラン限定らしいですが [1] 。 なので、とりあえず作ってみました。 そこそこいい感じですね。 じゃあ次は、同様の手順で効果音を色々と生…"
+    },
     {
       "id": "n9d358199a985",
       "title": "Claudeを使って、さらに高性能なAIを開発することができなくなる？",
