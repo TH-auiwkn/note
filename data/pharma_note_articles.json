@@ -1,11 +1,27 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-27T01:17:21.794298+00:00",
+  "generatedAt": "2026-12-28T01:58:55.961643+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 542,
+  "articleCount": 543,
   "articles": [
+    {
+      "id": "n62b976a69716",
+      "title": "文部科学省の「初等中等教育段階における生成AIの利活用に関するガイドライン」がアップデートされました",
+      "url": "https://note.com/pharma_i_cist/n/n62b976a69716",
+      "date": "2026-12-28",
+      "category": "literacy",
+      "tags": [
+        "教育",
+        "学校",
+        "薬剤師",
+        "薬局",
+        "文部科学省",
+        "ガイドライン"
+      ],
+      "summary": "2026年12月23日、文部科学省の第12回デジタル学習基盤特別委員会において、「初等中等教育段階における生成AIの利活用に関するガイドライン（Ver. 2.1）の改定素案」が示されました。 こちらは、2024年12月26日に公表されたVer. 2.0を、最近のAI技術の進展や現場での活用の実態を踏まえて見直したものになります。 今回はこの「初等中等教育段階…"
+    },
     {
       "id": "nb290fb234a01",
       "title": "たまにはゆる〜いAIの記事を…その10",
