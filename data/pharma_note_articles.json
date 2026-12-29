@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-28T01:58:55.961643+00:00",
+  "generatedAt": "2026-12-29T04:09:57.579409+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 543,
+  "articleCount": 544,
   "articles": [
+    {
+      "id": "nf202b9592177",
+      "title": "薬学領域の問題でAIが誤答したとき、その解説にはどのような特徴があるのか",
+      "url": "https://note.com/pharma_i_cist/n/nf202b9592177",
+      "date": "2026-12-29",
+      "category": "news",
+      "tags": [
+        "研究",
+        "医療",
+        "リスク",
+        "薬剤師",
+        "論文",
+        "薬局",
+        "国家試験",
+        "ハルシネーション"
+      ],
+      "summary": "元論文：Kim, S et al., (2026). Linguistic markers of error and faculty-validated model rating of artificial intelligence explanations in pharmacy education: Development and validation…"
+    },
     {
       "id": "n62b976a69716",
       "title": "文部科学省の「初等中等教育段階における生成AIの利活用に関するガイドライン」がアップデートされました",
