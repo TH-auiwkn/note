@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-29T04:09:57.579409+00:00",
+  "generatedAt": "2026-12-30T02:31:42.074841+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 544,
+  "articleCount": 545,
   "articles": [
+    {
+      "id": "ndc6f38fcd815",
+      "title": "ChatGPTのWeb検索は、何を参照している？",
+      "url": "https://note.com/pharma_i_cist/n/ndc6f38fcd815",
+      "date": "2026-12-30",
+      "category": "blog",
+      "tags": [
+        "ChatGPT",
+        "リスク",
+        "OpenAI",
+        "薬剤師",
+        "検索",
+        "薬局",
+        "AIリテラシー"
+      ],
+      "summary": "このページでは、ChatGPTがWeb検索を行う際に、どのように検索対象を決定し、どのように検索結果の優先順位を付け、そしてどのようにユーザーに合わせた回答を生成しているのかについて解説されています。 今回はこのページの内容を実際に確認し、ChatGPTのWeb検索について学んでいきましょう。 ChatGPTのWeb検索の仕組み1. 基本 OpenAIの解説…"
+    },
     {
       "id": "nf202b9592177",
       "title": "薬学領域の問題でAIが誤答したとき、その解説にはどのような特徴があるのか",
