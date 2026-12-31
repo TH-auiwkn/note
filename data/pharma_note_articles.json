@@ -1,11 +1,28 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-30T02:31:42.074841+00:00",
+  "generatedAt": "2026-12-31T02:18:54.931532+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 545,
+  "articleCount": 546,
   "articles": [
+    {
+      "id": "n27a57ab4ec04",
+      "title": "2026年は、どんな年だったか",
+      "url": "https://note.com/pharma_i_cist/n/n27a57ab4ec04",
+      "date": "2026-12-31",
+      "category": "blog",
+      "tags": [
+        "2026年",
+        "薬剤師",
+        "挨拶",
+        "2026年の振り返り",
+        "薬局",
+        "大晦日",
+        "お礼"
+      ],
+      "summary": "早いもので、もう大晦日です。 なんとか今年も無事に年を越せそうで安堵していますが、年を越すまでが2026年ですから（？）、皆様も感染症やお怪我に気をつけて、最後まで油断しないようにしましょう。 …え？ 去年と一緒？ …よく分かりましたね（景品なし）。 というわけで、今年も「2026年の私はどんな感じだったか」を振り返ってみましょう。 ＜去年の大晦日の記事＞…"
+    },
     {
       "id": "ndc6f38fcd815",
       "title": "ChatGPTのWeb検索は、何を参照している？",
