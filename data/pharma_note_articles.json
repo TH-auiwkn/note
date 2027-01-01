@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2026-12-31T02:18:54.931532+00:00",
+  "generatedAt": "2027-01-01T02:32:02.410392+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 546,
+  "articleCount": 547,
   "articles": [
+    {
+      "id": "n9280180778d5",
+      "title": "2027年になったので…",
+      "url": "https://note.com/pharma_i_cist/n/n9280180778d5",
+      "date": "2027-01-01",
+      "category": "blog",
+      "tags": [
+        "数学",
+        "薬剤師",
+        "挨拶",
+        "検証",
+        "新年",
+        "薬局",
+        "素数",
+        "2027"
+      ],
+      "summary": "皆様、あけましておめでとうございます。 今年もよろしくお願いいたします。 さて、皆様は新しい年を迎えた時、最初に何をしますか？ これは私の勝手な想像ですが、書き初めの代わりに新しい年（西暦）の数字が素数かどうかを検証されている方が多いのではないでしょうか。 ただ、今年は西暦2027年なので、直近3年（2024、2025、2026）と比較すると検証の難易度が高…"
+    },
     {
       "id": "n27a57ab4ec04",
       "title": "2026年は、どんな年だったか",
