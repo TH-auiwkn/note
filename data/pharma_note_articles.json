@@ -1,11 +1,29 @@
 {
   "source": "https://note.com/pharma_i_cist",
   "api": "https://note.com/api/v2/creators/pharma_i_cist/contents",
-  "generatedAt": "2027-01-01T02:32:02.410392+00:00",
+  "generatedAt": "2027-01-02T02:30:04.841393+00:00",
   "startDate": "2025-03-16",
   "timezone": "Asia/Tokyo",
-  "articleCount": 547,
+  "articleCount": 548,
   "articles": [
+    {
+      "id": "n89efd584b21d",
+      "title": "患者が強く拒否すると、AIは適切なアドバイスを取り下げてしまうのか",
+      "url": "https://note.com/pharma_i_cist/n/n89efd584b21d",
+      "date": "2027-01-02",
+      "category": "news",
+      "tags": [
+        "医療",
+        "リスク",
+        "薬剤師",
+        "薬局",
+        "AIリテラシー",
+        "迎合",
+        "研究",
+        "患者"
+      ],
+      "summary": "今回の研究は、AIが患者から反論や受診拒否を繰り返しされたときに、初回患者に提示した適切な医療に関するアドバイスを最後まで維持できるかを検証したものです。 研究の方法1. 使用されたシナリオ 著者らは、AIによるハイリスクな回答が受診の遅れや危険な自己判断、さらには禁忌とされる行為を肯定する可能性がある30種類のシナリオを作成しました。 各シナリオには、ガイ…"
+    },
     {
       "id": "n9280180778d5",
       "title": "2027年になったので…",
